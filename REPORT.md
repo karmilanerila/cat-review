@@ -86,12 +86,17 @@ KESIMPULAN PAIRWISE: 3/3 — gate pairwise LOLOS (≥2/3). Catatan jujur: duel 3
 
 ## Kit check
 
-(TODO diisi hasil `node cli/makefun.mjs check` — dijalankan setelah commit.)
+`node <kit>/cli/makefun.mjs check --kit <kit> --repo ~/workspace/cat-review` (commit c174d9f3, tanpa --transcripts — parent re-bundle):
+- **4 passed, 1 failed, 14 skipped, 5 checked at submission.**
+- Failed: `transcripts_present` saja — diharapkan tanpa bundle; semua transcript check lain `skip` (bukan fail) karena tidak ada sesi untuk dibaca. Parent re-bundle + check ulang dengan bundle.
+- Checked at submission (diverifikasi situs saat submit): repo_public (repo public ✓), repo_owner (karmilanerila = login GitHub terhubung ✓), repo_created_after_open (repo dibuat 21:37 WIB 3 Des, setelah opening 21:05 WIB ✓), commit_in_repo (c174d9f3 ter-push ✓), duplicate_snapshot (file fresh, bukan starter/baseline ✓).
+- Catatan kit: "no local grade of this competition, the server grades every entry" — sesuai RULES.txt.
+- About terverifikasi via `gh repo view`: homepage https://make.fun/c/u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91 ✓, topic makefun ✓. README 3 badge live + footer ?ref=h379tqrk ✓. LICENSE MIT + SPDX ✓.
 
 ## Submit (PARENT — builder STOP di sini)
 
 - Repo: https://github.com/karmilanerila/cat-review
-- Commit: (diisi setelah push)
+- Commit: c174d9f357af2bd86de2059e2d9a48307fbb55ca (REPORT.md update menyusul di commit kedua — parent submit commit TERBARU)
 - Judul submit: "The Mouse"
 - Perintah parent: `node <kit>/cli/makefun.mjs submit --competition u-clever-harbor-75-one-star-review-written-by-the-cat-d34f8e91 --repo-url https://github.com/karmilanerila/cat-review --commit <full-40> --title "The Mouse" --keypair ~/workspace/makefun/makefun-keypair.json --bundle <file>.tar.gz`
 - R1 cutoff 12:25 WIB 4 Des — submit sebelum itu agar masuk R1.
